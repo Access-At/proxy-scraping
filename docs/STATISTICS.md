@@ -18,11 +18,11 @@
 
 | Proxy Type | Count |
 |------------|-------|
+| unknown | 4 |
 | http | 21 |
 | socks4 | 20 |
 | socks5 | 22 |
 | https | 14 |
-| unknown | 4 |
 | http_anonymous | 1 |
 | socks4_anonymous | 1 |
 | socks5_anonymous | 1 |
@@ -32,30 +32,30 @@
 
 | Name | Total Proxies | Live Proxies | Dead Proxies |
 |------|---------------|--------------|---------------|
+| multiproxy.org | 0 | 0 | 0 |
 | rotatingproxies.com | 0 | 0 | 0 |
 | proxydb.net | 0 | 0 | 0 |
-| spys | 0 | 0 | 0 |
-| multiproxy.org | 0 | 0 | 0 |
 | ErcinDedeoglu | 0 | 0 | 0 |
 | rootjazz.com | 1 | 0 | 1 |
-| roosterkid | 308 | 25 | 283 |
-| clarketm | 400 | 1 | 399 |
+| roosterkid | 309 | 23 | 286 |
 | opsxcq | 343 | 0 | 343 |
-| Zaeem20 | 358 | 52 | 306 |
-| my-proxy.com | 840 | 77 | 763 |
-| mmppx12 | 1001 | 64 | 937 |
-| ShiftyTR | 993 | 71 | 922 |
-| proxy-list.download | 1001 | 14 | 987 |
-| sunny9577 | 1001 | 35 | 966 |
-| proxyscrape.com | 1001 | 814 | 187 |
-| proxy4parsing | 1001 | 1 | 1000 |
-| jetkai | 1001 | 2 | 999 |
-| TheSpeedX | 1001 | 175 | 826 |
-| openproxylist.xyz | 1001 | 46 | 955 |
-| hookzof | 1001 | 248 | 753 |
-| monosans | 1001 | 144 | 857 |
-| proxyspace.pro | 1001 | 163 | 838 |
-| zloi-user | 1001 | 184 | 817 |
-| B4RC0DE-TM | 1001 | 36 | 965 |
-| proxifly | 1001 | 159 | 842 |
-| proxylist.geonode.com | 1001 | 85 | 916 |
+| Zaeem20 | 358 | 59 | 299 |
+| clarketm | 400 | 1 | 399 |
+| openproxylist.xyz | 0 | 0 | 0 |
+| proxylist.geonode.com | 0 | 0 | 0 |
+| my-proxy.com | 0 | 0 | 0 |
+| proxy-list.download | 0 | 0 | 0 |
+| proxy4parsing | 0 | 0 | 0 |
+| hookzof | 0 | 0 | 0 |
+| jetkai | 0 | 0 | 0 |
+| spys | 0 | 0 | 0 |
+| proxifly | 0 | 0 | 0 |
+| ShiftyTR | 0 | 0 | 0 |
+| monosans | 0 | 0 | 0 |
+| TheSpeedX | 0 | 0 | 0 |
+| proxyscrape.com | 0 | 0 | 0 |
+| mmppx12 | 0 | 0 | 0 |
+| B4RC0DE-TM | 0 | 0 | 0 |
+| zloi-user | 0 | 0 | 0 |
+| sunny9577 | 0 | 0 | 0 |
+| proxyspace.pro | 0 | 0 | 0 |
